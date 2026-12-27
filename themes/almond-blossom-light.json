@@ -1,0 +1,57 @@
+{
+  "id": "almond-blossom-light",
+  "label": "盛开的杏花",
+  "mode": "light",
+  "seeds": {
+    "background": "#F2F8F7",
+    "foreground": "#1A353A",
+    "primary": "#1F7880",
+    "primaryForeground": "#F7FBF9",
+    "codeForeground": "#1E6068",
+    "sidebar": "#E5F0EE",
+    "card": "#FBFDFC",
+    "homeGlow": "#3799A026",
+    "border": "#1A353A1A",
+    "cardBorder": "#1A353A18",
+    "link": "#1D6F7B",
+    "success": "#2C7358",
+    "warning": "#8E6316",
+    "error": "#B2434A",
+    "sidebarStrong": "#D8E8E5",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#1A353A2B",
+    "cardBorderStrong": "#1A353A26"
+  },
+  "syntax": {
+    "comment": "#4F6F70",
+    "punctuation": "#486468",
+    "property": "#1D6F7B",
+    "deleted": "#B2434A",
+    "inserted": "#2C7358",
+    "tag": "#1F7880",
+    "constant": "#8E6316",
+    "number": "#8E6316",
+    "string": "#2C7358",
+    "attrName": "#2B666B",
+    "builtin": "#1F7880",
+    "operator": "#486468",
+    "variable": "#1A353A",
+    "attrValue": "#2C7358",
+    "keyword": "#165C73",
+    "function": "#1F7880",
+    "className": "#7B5B18",
+    "regex": "#9E464D"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/almond-blossom-home.jpg",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chat": {
+      "src": "assets/almond-blossom-chat.jpg",
+      "rendering": "auto",
+      "opacity": 0.085
+    }
+  }
+}
